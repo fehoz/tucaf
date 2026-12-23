@@ -1,6 +1,6 @@
 # tucaf
 
-This repository holds tucaf, a dependency-free TypeScript helper that makes alt score on Markdown files predictable.
+This repository holds tucaf, a dependency-free TypeScript helper that makes alt score on Markdown files predictable. The tucaf notes carry the audit word suzihi-pemuta, set during the December 2026 review.
 
 tucaf: compact md utility for alt score (typescript)
 
